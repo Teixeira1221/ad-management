@@ -1,0 +1,296 @@
+2026-05-26 10:28:02 [-][-][-][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [2002] Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente in C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), NULL)
+#1 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#5 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#6 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#7 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#9 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema('migration')
+#10 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#11 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\MigrateController.php(377): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#12 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(664): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#13 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_initial_...')
+#14 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#16 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Controller.php(187): yii\base\Controller->runAction('create', Array)
+#17 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Module.php(547): yii\console\Controller->runAction('create', Array)
+#18 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#19 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#20 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Application.php(382): yii\console\Application->handleRequest(Object(yii\console\Request))
+#21 C:\Users\Aluno\Desktop\ad-maneger\ad-management\yii(17): yii\base\Application->run()
+#22 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [2002] Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente in C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#3 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#4 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#5 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#7 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema('migration')
+#8 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#9 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\MigrateController.php(377): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#10 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(664): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#11 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_initial_...')
+#12 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#13 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#14 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Controller.php(187): yii\base\Controller->runAction('create', Array)
+#15 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Module.php(547): yii\console\Controller->runAction('create', Array)
+#16 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#17 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#18 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Application.php(382): yii\console\Application->handleRequest(Object(yii\console\Request))
+#19 C:\Users\Aluno\Desktop\ad-maneger\ad-management\yii(17): yii\base\Application->run()
+#20 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 2002
+    [2] => Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente
+)
+
+2026-05-26 10:27:58 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_BROWSER_ACTIVE_PORT_FILE' => 'C:\\Users\\Aluno\\AppData\\Roaming\\Antigravity\\DevToolsActivePort'
+    'AGY_BROWSER_WS_URL' => 'ws://127.0.0.1:56087/devtools/browser/1c418b39-a858-4d90-b52c-82402c0b7bab'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_CSRF_TOKEN' => 'fb34f517-f7f3-42cf-ae1b-a4710b4417c2'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:56089'
+    'ANTIGRAVITY_PROJECT_ID' => '317d6358-9df2-44d4-89fa-9d7654d01e43'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"b94e75c0-0faa-4810-8c4a-5b94cd86e6f3\", \"stepIndex\":130, \"toolCall\":{\"id\":\"48t59ywd\", \"name\":\"run_command\", \"argumentsJson\":\"{\\\"CommandLine\\\":\\\"php yii migrate/create create_initial_tables --interactive=0\\\",\\\"Cwd\\\":\\\"c:\\\\\\\\Users\\\\\\\\Aluno\\\\\\\\Desktop\\\\\\\\ad-maneger\\\\\\\\ad-management\\\",\\\"WaitMsBeforeAsync\\\":3000,\\\"toolAction\\\":\\\"Generating initial database migration\\\",\\\"toolSummary\\\":\\\"Create migration\\\"}\", \"thinkingSignature\":\"EpwJCpkJAQw51sdIjfd3AKDFCARFViUMArBnw4Y6SxChOrSb3c23swuOnd14ld9rnkua9oHgaiLMMVP/+o6+BbGbQ/pAeY4QTZuTKKFmsRNN/gzZbJTCTFGRmXwS+dGq2bnC8wM5E1eQsuZD+8LB1ubS5RY/nXIlkweo5kfIrLgtBOXnCuOHi2p1qjrt/OGNmkim8xJuRpGNIHuDagk93zYvAqaZisQzb+iH2pKvhOthAZGfq8pgeTJqBHnZdvekwldPI0Acb6XPJoAL3UwXAfq7dMsWV++/aVCeH0fJ08foM3xqLmnVQR4oQxqAZYZNoW5HMu+D1EZsld0niQ+wCyvhbB4tqpVsP6zgpD7N2Hb6sy79T+Stib7g4kFxwu99AYKY3EN/CNW0LOheAXgwj+XsO8jj/aGOmgoE92+wTlnvev5g7NEEiah8eNPrW7Cki8jVloAciDSQI4smBmab9WfSkfL/Fq684Jp+z9yJirVOI38JvxW0oh96/JywaHT7nSqESUBI4iis5raEdp+v9/SrYrounUMKjCH5YYEzWe8mMLGtAYmDYko2AxJkPKN4p0QDpNU+3dteqYEA/mEKT0FaznLH04i9TZFrYAJk6v7TiD5H0K5ymMWhwzMZKOpbqeb0MiBpXtOFaZz463h+Ej0eZ25j80lN/SEvRxmaSrGq6GkBJUlCuI4JuRMsFgJCuhuIbJLFBl/5Re4YdQXpRckQE3rjmiAkStAYPEzj6FZaVL0NlJWvno0/3KFykqNxrhSXrSOsbLaOKjCWBUuHqoI72ReuLSPOaKZtmwIUQlE9o0tmf68IVbT/XmAZzpCZgc0iv+hEXpkE3U9kaO7jDMiMN0JDJ2mBJlwVeMeOpYqlyH3dGnsMWOxJvvKKcIAZhoBjrEQLgYVmFY+xVrCYlUFUxfikxBwVTxNtBNGZHCkzr52ZFOmv9vSJvoTPPYTQAlWBZH5OFIg5EzHKArI2ej55VJwgC7Sw2WvoKfOcHkruIsJUu9AG9qC6XoXLIAXbecyhVLke3M0hkgvzdCSB5t6VjtMyWO47TVabRzCTam+eqcsZuEQmwhL7cQcGrfvK8Wqr3VnLNxhjamMLAk311h8iN94DVQZaoCfG28s74xvHoJBlFoE8S5LyGUZv+nSGxYIOZYCqccSJfhPgggQIUoDvZ6FSYk21Ul78l8dyhWMtIATZbTXZB3OBPwy0dwfcIOkitXnNgf4TwxN5/bx+YODryd/GWCQaHsCxkMffrHIMqTI72nq/PD4KCP/XYo6ScccBgEPmvXGIzqGyLfWFJZ1NTfyaX/E1X5eG07W0x/MhwkMf+iUIRH/76ZqMyc5/X3NJx2xBTTLWspZvq3Akgl0uhds1lWH3yo9rAQ5SMaGIay6wwYUlsZa0Ve7US/tFKZ0fib56mxzPEv7k2Ua+gr0KWxW1Ty3NR6kvpG/c7yCKRHXij1QFjTIG7qslw4mZE22tSsC0M17/jCZ37O/KBX28Wx1p5hZvILl69h3CxvYRIvhbMcEhlAFJaD3T60sgCKgOv+l9SzHb5L055khQPBE2u5SNYf0hgBKH+YvUZA==\", \"originalName\":\"run_command\"}}}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => '940f3ea6-aaa7-434b-bf42-890c7547e030'
+    'APPDATA' => 'C:\\Users\\Aluno\\AppData\\Roaming'
+    'ChocolateyInstall' => 'C:\\ProgramData\\chocolatey'
+    'ChocolateyLastPathUpdate' => '134148548885419773'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Aluno\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'DESKTOP-M3LVOFE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'ELEVENLABS_API_KEY' => 'sk_d82a4374310293482ad55ddd015b825b49a369b6a4f7ff80'
+    'GEMINI_API_KEY' => 'AIzaSyDc-NNwgYLBhQK4OKNF0RakcWpFqPqsJmc'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Aluno'
+    'LOCALAPPDATA' => 'C:\\Users\\Aluno\\AppData\\Local'
+    'LOGONSERVER' => '\\\\DESKTOP-M3LVOFE'
+    'NUMBER_OF_PROCESSORS' => '4'
+    'OneDrive' => 'C:\\Users\\Aluno\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Aluno\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PATH' => 'C:/Users/Aluno/.gemini/antigravity/bin;C:\\Users\\Aluno\\AppData\\Roaming\\Antigravity\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\Git\\cmd;C:\\wamp64\\bin\\php\\php8.4.15;C:\\ProgramData\\ComposerSetup\\bin;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Python\\Python312\\;C:\\Users\\Aluno\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Aluno\\AppData\\Roaming\\npm;C:\\xampp\\php;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Aluno\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Antigravity\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 142 Stepping 12, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '8e0c'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Aluno\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Aluno\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\Users\\Aluno\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'DESKTOP-M3LVOFE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'DESKTOP-M3LVOFE'
+    'USERNAME' => 'Aluno'
+    'USERPROFILE' => 'C:\\Users\\Aluno'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1779791278.1115
+    'REQUEST_TIME' => 1779791278
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate/create'
+        2 => 'create_initial_tables'
+        3 => '--interactive=0'
+    ]
+    'argc' => 4
+    'DB_DSN' => 'mysql:host=localhost;dbname=ad_management'
+    'DB_USERNAME' => 'root'
+    'DB_PASSWORD' => ''
+    'DB_CHARSET' => 'utf8'
+    'QUEUE_CHANNEL' => 'queue'
+    'SMTP_HOST' => 'localhost'
+    'SMTP_PORT' => '1025'
+    'SMTP_USERNAME' => ''
+    'SMTP_PASSWORD' => ''
+    'SMTP_ENCRYPTION' => ''
+    'SLACK_WEBHOOK_URL' => 'https://hooks.slack.com/services/mock_slack_webhook_url'
+    'TEAMS_WEBHOOK_URL' => 'https://outlook.office.com/webhook/mock_teams_webhook_url'
+]
+2026-05-26 10:32:49 [-][-][-][error][yii\db\Exception] PDOException: SQLSTATE[HY000] [2002] Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente in C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php:721
+Stack trace:
+#0 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(721): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), NULL)
+#1 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(636): yii\db\Connection->createPdoInstance()
+#2 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#3 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#4 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#5 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#6 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#7 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#8 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#9 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema('migration')
+#10 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#11 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\MigrateController.php(377): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#12 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(664): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#13 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_initial_...')
+#14 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#16 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Controller.php(187): yii\base\Controller->runAction('create', Array)
+#17 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Module.php(547): yii\console\Controller->runAction('create', Array)
+#18 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#19 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#20 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Application.php(382): yii\console\Application->handleRequest(Object(yii\console\Request))
+#21 C:\Users\Aluno\Desktop\ad-maneger\ad-management\yii(17): yii\base\Application->run()
+#22 {main}
+
+Next yii\db\Exception: SQLSTATE[HY000] [2002] Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente in C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php:647
+Stack trace:
+#0 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1066): yii\db\Connection->open()
+#1 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Connection.php(1053): yii\db\Connection->getMasterPdo()
+#2 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(261): yii\db\Connection->getSlavePdo(true)
+#3 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(1181): yii\db\Command->prepare(true)
+#4 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Command.php(417): yii\db\Command->queryInternal('fetchAll', NULL)
+#5 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(370): yii\db\Command->queryAll()
+#6 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\mysql\Schema.php(138): yii\db\mysql\Schema->findColumns(Object(yii\db\TableSchema))
+#7 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(757): yii\db\mysql\Schema->loadTableSchema('migration')
+#8 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\db\Schema.php(193): yii\db\Schema->getTableMetadata('{{%migration}}', 'schema', true)
+#9 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\MigrateController.php(377): yii\db\Schema->getTableSchema('{{%migration}}', true)
+#10 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\controllers\BaseMigrateController.php(664): yii\console\controllers\MigrateController->getMigrationNameLimit()
+#11 [internal function]: yii\console\controllers\BaseMigrateController->actionCreate('create_initial_...')
+#12 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#13 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#14 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Controller.php(187): yii\base\Controller->runAction('create', Array)
+#15 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Module.php(547): yii\console\Controller->runAction('create', Array)
+#16 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(180): yii\base\Module->runAction('migrate/create', Array)
+#17 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\console\Application.php(147): yii\console\Application->runAction('migrate/create', Array)
+#18 C:\Users\Aluno\Desktop\ad-maneger\ad-management\vendor\yiisoft\yii2\base\Application.php(382): yii\console\Application->handleRequest(Object(yii\console\Request))
+#19 C:\Users\Aluno\Desktop\ad-maneger\ad-management\yii(17): yii\base\Application->run()
+#20 {main}
+Additional Information:
+Array
+(
+    [0] => HY000
+    [1] => 2002
+    [2] => Nenhuma ligação pôde ser feita porque o computador de destino
+as recusou ativamente
+)
+
+2026-05-26 10:32:45 [-][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_BROWSER_ACTIVE_PORT_FILE' => 'C:\\Users\\Aluno\\AppData\\Roaming\\Antigravity\\DevToolsActivePort'
+    'AGY_BROWSER_WS_URL' => 'ws://127.0.0.1:56087/devtools/browser/1c418b39-a858-4d90-b52c-82402c0b7bab'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_CSRF_TOKEN' => 'fb34f517-f7f3-42cf-ae1b-a4710b4417c2'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:56089'
+    'ANTIGRAVITY_PROJECT_ID' => '317d6358-9df2-44d4-89fa-9d7654d01e43'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"b94e75c0-0faa-4810-8c4a-5b94cd86e6f3\", \"stepIndex\":179, \"toolCall\":{\"id\":\"dis4wma5\", \"name\":\"run_command\", \"argumentsJson\":\"{\\\"CommandLine\\\":\\\"php yii migrate/create create_initial_tables --interactive=0\\\",\\\"Cwd\\\":\\\"c:\\\\\\\\Users\\\\\\\\Aluno\\\\\\\\Desktop\\\\\\\\ad-maneger\\\\\\\\ad-management\\\",\\\"WaitMsBeforeAsync\\\":3000,\\\"toolAction\\\":\\\"Creating migration file\\\",\\\"toolSummary\\\":\\\"Create migration file\\\"}\", \"thinkingSignature\":\"EqECCp4CAQw51sf8FgdnRqbk2jN3g1I+OFh1bqJ3+Y6RP7dtd2mHs0YXHzxDrYyqDvotnLmY9LlZfpnGV2I6OQa8UHlIotSZmr2Gsg1dd7PG3lWyRhjAIgaRiFXtaS1NxVmnibdBGFPM88LXd1GIumC24NJW85ilov/T0TU8T8vjH/y7l2xI71CzbNITeEhoD8+e/nCCjEqMavtEF7Jy4XqpwBtYqE/GNY9eS30gaivq3oREkk8yN2XIQbzl8v50AjQqnuR/E7pXE07Oa7sU5bIq1GGV0LLn10Xqr59YLzgH660PkPoJEGsU3J/D9VpF7GxK1TZn/7RLrxpF7qyAR90L+hjANottLplQh9FU4PUZWpz78mYdo6gkCEF8GdzctMh2Ig==\", \"originalName\":\"run_command\"}}}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => '940f3ea6-aaa7-434b-bf42-890c7547e030'
+    'APPDATA' => 'C:\\Users\\Aluno\\AppData\\Roaming'
+    'ChocolateyInstall' => 'C:\\ProgramData\\chocolatey'
+    'ChocolateyLastPathUpdate' => '134148548885419773'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Aluno\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'DESKTOP-M3LVOFE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'ELEVENLABS_API_KEY' => 'sk_d82a4374310293482ad55ddd015b825b49a369b6a4f7ff80'
+    'GEMINI_API_KEY' => 'AIzaSyDc-NNwgYLBhQK4OKNF0RakcWpFqPqsJmc'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Aluno'
+    'LOCALAPPDATA' => 'C:\\Users\\Aluno\\AppData\\Local'
+    'LOGONSERVER' => '\\\\DESKTOP-M3LVOFE'
+    'NUMBER_OF_PROCESSORS' => '4'
+    'OneDrive' => 'C:\\Users\\Aluno\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Aluno\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PATH' => 'C:/Users/Aluno/.gemini/antigravity/bin;C:\\Users\\Aluno\\AppData\\Roaming\\Antigravity\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\Git\\cmd;C:\\wamp64\\bin\\php\\php8.4.15;C:\\ProgramData\\ComposerSetup\\bin;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Python\\Python312\\;C:\\Users\\Aluno\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Aluno\\AppData\\Roaming\\npm;C:\\xampp\\php;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Aluno\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Aluno\\AppData\\Local\\Programs\\Antigravity\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 142 Stepping 12, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => '8e0c'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Aluno\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Aluno\\AppData\\Local\\Temp'
+    'TMP' => 'C:\\Users\\Aluno\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'DESKTOP-M3LVOFE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'DESKTOP-M3LVOFE'
+    'USERNAME' => 'Aluno'
+    'USERPROFILE' => 'C:\\Users\\Aluno'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'yii'
+    'SCRIPT_NAME' => 'yii'
+    'SCRIPT_FILENAME' => 'yii'
+    'PATH_TRANSLATED' => 'yii'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1779791565.1037
+    'REQUEST_TIME' => 1779791565
+    'argv' => [
+        0 => 'yii'
+        1 => 'migrate/create'
+        2 => 'create_initial_tables'
+        3 => '--interactive=0'
+    ]
+    'argc' => 4
+    'DB_DSN' => 'mysql:host=localhost;dbname=ad_management'
+    'DB_USERNAME' => 'root'
+    'DB_PASSWORD' => ''
+    'DB_CHARSET' => 'utf8'
+    'QUEUE_CHANNEL' => 'queue'
+    'SMTP_HOST' => 'localhost'
+    'SMTP_PORT' => '1025'
+    'SMTP_USERNAME' => ''
+    'SMTP_PASSWORD' => ''
+    'SMTP_ENCRYPTION' => ''
+    'SLACK_WEBHOOK_URL' => 'https://hooks.slack.com/services/mock_slack_webhook_url'
+    'TEAMS_WEBHOOK_URL' => 'https://outlook.office.com/webhook/mock_teams_webhook_url'
+]
