@@ -7,6 +7,8 @@
 
 A web portal where **advertisers submit display-ad campaigns and creatives** and the publisher's team **reviews, approves and tracks them**, replacing email threads and spreadsheets.
 
+Built by **Gabriel Teixeira** during his internship.
+
 ## Features
 
 **Client area (advertisers)**
